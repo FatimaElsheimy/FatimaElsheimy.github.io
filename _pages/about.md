@@ -276,8 +276,32 @@ author_profile: false
   </section>
 
   <section id="talks" class="content-section">
-    <div class="section-label"><h2>Selected Talks</h2></div>
+    <div class="section-label"><h2>Talks &amp; Research Events</h2></div>
     <div class="section-body experience-list">
+      <article class="experience-item">
+        <div>
+          <h3 class="experience-title">Censorship Resistance vs Throughput in Multi-Proposer BFT Protocols</h3>
+          <div class="experience-subtitle">Invited Talk · IC3 Blockchain Camp</div>
+        </div>
+        <div class="experience-date">Jun 2026</div>
+      </article>
+
+      <article class="experience-item">
+        <div>
+          <h3 class="experience-title">Uniswap Foundation Research Week</h3>
+          <div class="experience-subtitle">Invited participant · Research retreat</div>
+        </div>
+        <div class="experience-date">Jun 2026</div>
+      </article>
+
+      <article class="experience-item">
+        <div>
+          <h3 class="experience-title">Optimal Best-of-Both-Worlds Consensus</h3>
+          <div class="experience-subtitle">Invited Talk · NY CryptoDay, New York University</div>
+        </div>
+        <div class="experience-date">May 29, 2026</div>
+      </article>
+
       <article class="experience-item">
         <div>
           <h3 class="experience-title">Optimal Best-of-Both-Worlds Consensus</h3>
@@ -288,10 +312,18 @@ author_profile: false
 
       <article class="experience-item">
         <div>
-          <h3 class="experience-title">Censorship Resistance vs Throughput in Multi-Proposer BFT Protocols</h3>
-          <div class="experience-subtitle">Invited Talk · IC3 2026</div>
+          <h3 class="experience-title">UC Santa Barbara Distributed Computing Seminar</h3>
+          <div class="experience-subtitle">Seminar invitation</div>
         </div>
         <div class="experience-date">2026</div>
+      </article>
+
+      <article class="experience-item">
+        <div>
+          <h3 class="experience-title">Early Stopping Byzantine Agreement</h3>
+          <div class="experience-subtitle">Yale Applied Cryptography Laboratory Seminar</div>
+        </div>
+        <div class="experience-date">Mar 28, 2025</div>
       </article>
     </div>
   </section>
