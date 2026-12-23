@@ -11,6 +11,7 @@ author_profile: false
     <div class="home-controls">
       <nav class="home-nav" aria-label="Primary navigation">
         <a href="#about">About</a>
+        <a href="#news">News</a>
         <a href="#publications">Publications</a>
         <a href="#experience">Experience</a>
         <a href="#talks">Talks</a>
@@ -52,6 +53,18 @@ author_profile: false
       <p>
         My research focuses on distributed systems, multiparty computation, and blockchain protocols.
       </p>
+    </div>
+  </section>
+
+  <section id="news" class="content-section">
+    <div class="section-label"><h2>News</h2></div>
+    <div class="section-body">
+      <h3 class="experience-title">2026</h3>
+      <h4 class="mini-heading">December</h4>
+      <ul class="compact-list">
+        <li>I will serve on the program committee of ICBC 2027.</li>
+        <li>Received a $110,000 Stellar academic research grant.</li>
+      </ul>
     </div>
   </section>
 
